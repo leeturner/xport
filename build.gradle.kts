@@ -6,7 +6,7 @@ plugins {
     id("org.jetbrains.kotlin.plugin.allopen") version "2.5.0"
     id("com.gradleup.shadow") version "9.6.1"
     id("io.micronaut.application") version "5.1.0"
-    id("org.jmailen.kotlinter") version "5.7.0"
+    id("org.jmailen.kotlinter") version "5.7.1"
     id("dev.detekt") version "2.0.0-alpha.7"
 }
 
