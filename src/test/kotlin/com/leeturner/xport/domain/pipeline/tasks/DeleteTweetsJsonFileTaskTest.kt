@@ -2,7 +2,6 @@ package com.leeturner.xport.domain.pipeline.tasks
 import com.leeturner.xport.isLeft
 import com.leeturner.xport.isRight
 import com.leeturner.xport.testContext
-import com.leeturner.xport.toFile
 import io.micronaut.test.extensions.junit5.annotation.MicronautTest
 import org.junit.jupiter.api.Test
 import org.junit.jupiter.api.io.TempDir

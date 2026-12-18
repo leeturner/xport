@@ -35,7 +35,7 @@ dependencies {
     testImplementation("io.strikt:strikt-core:0.35.1")
     testImplementation("org.skyscreamer:jsonassert:2.0-rc1")
 
-    detektPlugins("io.github.leeturner:arrow-detekt-rules:0.3.0")
+    detektPlugins("io.github.leeturner:arrow-detekt-rules:0.4.0")
 }
 
 application {
@@ -57,7 +57,6 @@ kotlinter {
 }
 
 detekt {
-    toolVersion = "2.0.0-alpha.6"
     config.setFrom(file("config/detekt/detekt.yml"))
     buildUponDefaultConfig = true
 }
